@@ -1,0 +1,3704 @@
+{
+  "metadata": {
+    "name": "UI Kit Gallery",
+    "source_file": "Ui Design Kit (standalone).html",
+    "source_sha256": "fc072197b47e708ec28cf758bf72a01563b6f77fb0fa79794a98b4855b2265b2",
+    "extracted_at_utc": "2026-05-30T09:16:16.626028+00:00",
+    "source_of_truth": "Uploaded standalone HTML bundle",
+    "bundle": {
+      "template_present": true,
+      "manifest_entries": 30,
+      "external_resources": [
+        {
+          "id": "logo",
+          "uuid": "a66fea64-7d8e-4bb6-b22b-6aebbf882b83"
+        }
+      ],
+      "application_jsx_entries": [
+        "c60962bb-e41d-4e7f-81b5-bab3fa917497",
+        "0c40d3f6-a1cb-405b-8d8e-8c1d1495e85c",
+        "00e84da2-7c83-43a2-af63-23b951aa67af",
+        "f92cae85-8145-46ff-a4e0-4f73d866c629",
+        "6cb22f2c-9fc1-4bb5-bd97-e3d5eb87aec7",
+        "cdbc244b-e333-4ba8-9fa0-e191abb162c2"
+      ]
+    },
+    "implementation_note": "Values are preserved from the HTML/JSX source. CSS var references are intentionally not resolved unless theme-derived values are listed under themes[].derived_css_variables."
+  },
+  "css_variables": {
+    "raw": {
+      "--cream-0": {
+        "value": "#F5F5F7",
+        "category": "surfaces"
+      },
+      "--cream-1": {
+        "value": "#FFFFFF",
+        "category": "surfaces"
+      },
+      "--cream-2": {
+        "value": "#E7E7EC",
+        "category": "surfaces"
+      },
+      "--cream-shadow": {
+        "value": "#D6D6DC",
+        "category": "surfaces"
+      },
+      "--surface-mute": {
+        "value": "#EFEFF2",
+        "category": "surfaces"
+      },
+      "--sage-0": {
+        "value": "#1D1D1F",
+        "category": "primary_ink_accent"
+      },
+      "--sage-1": {
+        "value": "#3A3A3C",
+        "category": "primary_ink_accent"
+      },
+      "--sage-2": {
+        "value": "#C7C7CC",
+        "category": "primary_ink_accent"
+      },
+      "--sage-3": {
+        "value": "#F0EFFB",
+        "category": "primary_ink_accent"
+      },
+      "--ink-0": {
+        "value": "#1D1D1F",
+        "category": "ink_text_ramp"
+      },
+      "--ink-1": {
+        "value": "#2D2D2F",
+        "category": "ink_text_ramp"
+      },
+      "--ink-2": {
+        "value": "#6E6E73",
+        "category": "ink_text_ramp"
+      },
+      "--ink-3": {
+        "value": "#8A8A8F",
+        "category": "ink_text_ramp"
+      },
+      "--ink-4": {
+        "value": "#B0B0B6",
+        "category": "ink_text_ramp"
+      },
+      "--success": {
+        "value": "#2E7D54",
+        "category": "semantic"
+      },
+      "--success-tint": {
+        "value": "rgba(47, 138, 91, 0.12)",
+        "category": "semantic"
+      },
+      "--gold": {
+        "value": "#C0892E",
+        "category": "semantic"
+      },
+      "--gold-tint": {
+        "value": "rgba(192, 137, 46, 0.14)",
+        "category": "semantic"
+      },
+      "--terracotta": {
+        "value": "#C75A3F",
+        "category": "semantic"
+      },
+      "--terracotta-tint": {
+        "value": "rgba(199, 90, 63, 0.14)",
+        "category": "semantic"
+      },
+      "--info": {
+        "value": "#5B8DEF",
+        "category": "semantic"
+      },
+      "--info-tint": {
+        "value": "rgba(91, 141, 239, 0.12)",
+        "category": "semantic"
+      },
+      "--ai-1": {
+        "value": "#FFB7A8",
+        "category": "spectrum_ai_accents"
+      },
+      "--ai-2": {
+        "value": "#FFA9C9",
+        "category": "spectrum_ai_accents"
+      },
+      "--ai-3": {
+        "value": "#9B5CFF",
+        "category": "spectrum_ai_accents"
+      },
+      "--ai-4": {
+        "value": "#5B8DEF",
+        "category": "spectrum_ai_accents"
+      },
+      "--ai-5": {
+        "value": "#3FB8A8",
+        "category": "spectrum_ai_accents"
+      },
+      "--ai-g1": {
+        "value": "#C9B6FF",
+        "category": "spectrum_ai_accents"
+      },
+      "--ai-g2": {
+        "value": "#AFC8FF",
+        "category": "spectrum_ai_accents"
+      },
+      "--ai-tint": {
+        "value": "rgba(155, 92, 255, 0.12)",
+        "category": "spectrum_ai_accents"
+      },
+      "--glow-strength": {
+        "value": "0.4",
+        "category": "spectrum_ai_accents"
+      },
+      "--grad-spectrum": {
+        "value": "linear-gradient(100deg, var(--ai-3), var(--ai-4) 46%, var(--ai-5) 86%)",
+        "category": "gradients"
+      },
+      "--grad-ink": {
+        "value": "linear-gradient(160deg, var(--sage-1), var(--sage-0))",
+        "category": "gradients"
+      },
+      "--font-display": {
+        "value": "'Inter Tight', -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif",
+        "category": "typography"
+      },
+      "--font-body": {
+        "value": "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter Tight', system-ui, sans-serif",
+        "category": "typography"
+      },
+      "--font-mono": {
+        "value": "'JetBrains Mono', ui-monospace, monospace",
+        "category": "typography"
+      },
+      "--fs-display": {
+        "value": "84px",
+        "category": "typography"
+      },
+      "--fs-h1": {
+        "value": "46px",
+        "category": "typography"
+      },
+      "--fs-h2": {
+        "value": "26px",
+        "category": "typography"
+      },
+      "--fs-h3": {
+        "value": "22px",
+        "category": "typography"
+      },
+      "--fs-lead": {
+        "value": "16px",
+        "category": "typography"
+      },
+      "--fs-body": {
+        "value": "14px",
+        "category": "typography"
+      },
+      "--fs-sm": {
+        "value": "13px",
+        "category": "typography"
+      },
+      "--fs-xs": {
+        "value": "12px",
+        "category": "typography"
+      },
+      "--fs-eyebrow": {
+        "value": "11px",
+        "category": "typography"
+      },
+      "--fs-mono": {
+        "value": "11px",
+        "category": "typography"
+      },
+      "--tracking-tight": {
+        "value": "-0.035em",
+        "category": "typography"
+      },
+      "--tracking-eyebrow": {
+        "value": "0.14em",
+        "category": "typography"
+      },
+      "--sp-1": {
+        "value": "4px",
+        "category": "spacing"
+      },
+      "--sp-2": {
+        "value": "8px",
+        "category": "spacing"
+      },
+      "--sp-3": {
+        "value": "12px",
+        "category": "spacing"
+      },
+      "--sp-4": {
+        "value": "16px",
+        "category": "spacing"
+      },
+      "--sp-5": {
+        "value": "20px",
+        "category": "spacing"
+      },
+      "--sp-6": {
+        "value": "24px",
+        "category": "spacing"
+      },
+      "--sp-8": {
+        "value": "32px",
+        "category": "spacing"
+      },
+      "--sp-10": {
+        "value": "40px",
+        "category": "spacing"
+      },
+      "--sp-12": {
+        "value": "48px",
+        "category": "spacing"
+      },
+      "--sp-16": {
+        "value": "64px",
+        "category": "spacing"
+      },
+      "--r-sm": {
+        "value": "6px",
+        "category": "radius"
+      },
+      "--r-md": {
+        "value": "10px",
+        "category": "radius"
+      },
+      "--r-lg": {
+        "value": "14px",
+        "category": "radius"
+      },
+      "--r-xl": {
+        "value": "18px",
+        "category": "radius"
+      },
+      "--r-pill": {
+        "value": "999px",
+        "category": "radius"
+      },
+      "--sh-1": {
+        "value": "0 1px 3px rgba(20, 20, 30, 0.04)",
+        "category": "shadow_elevation"
+      },
+      "--sh-2": {
+        "value": "0 18px 44px -28px rgba(20, 20, 30, 0.28), 0 1px 3px rgba(20, 20, 30, 0.04)",
+        "category": "shadow_elevation"
+      },
+      "--sh-3": {
+        "value": "0 24px 60px -24px rgba(20, 20, 30, 0.34), 0 2px 6px rgba(20, 20, 30, 0.06)",
+        "category": "shadow_elevation"
+      },
+      "--sh-btn": {
+        "value": "0 10px 22px -12px rgba(20, 20, 30, 0.6)",
+        "category": "shadow_elevation"
+      },
+      "--ease-out": {
+        "value": "cubic-bezier(0.22, 0.8, 0.36, 1)",
+        "category": "motion"
+      },
+      "--dur-fast": {
+        "value": "0.12s",
+        "category": "motion"
+      },
+      "--dur-med": {
+        "value": "0.4s",
+        "category": "motion"
+      },
+      "--sidebar-w": {
+        "value": "244px",
+        "category": "layout"
+      },
+      "--topbar-h": {
+        "value": "64px",
+        "category": "layout"
+      }
+    },
+    "by_category": {
+      "surfaces": {
+        "cream-0": {
+          "value": "#F5F5F7"
+        },
+        "cream-1": {
+          "value": "#FFFFFF"
+        },
+        "cream-2": {
+          "value": "#E7E7EC"
+        },
+        "cream-shadow": {
+          "value": "#D6D6DC"
+        },
+        "surface-mute": {
+          "value": "#EFEFF2"
+        }
+      },
+      "primary_ink_accent": {
+        "sage-0": {
+          "value": "#1D1D1F"
+        },
+        "sage-1": {
+          "value": "#3A3A3C"
+        },
+        "sage-2": {
+          "value": "#C7C7CC"
+        },
+        "sage-3": {
+          "value": "#F0EFFB"
+        }
+      },
+      "ink_text_ramp": {
+        "ink-0": {
+          "value": "#1D1D1F"
+        },
+        "ink-1": {
+          "value": "#2D2D2F"
+        },
+        "ink-2": {
+          "value": "#6E6E73"
+        },
+        "ink-3": {
+          "value": "#8A8A8F"
+        },
+        "ink-4": {
+          "value": "#B0B0B6"
+        }
+      },
+      "semantic": {
+        "success": {
+          "value": "#2E7D54"
+        },
+        "success-tint": {
+          "value": "rgba(47, 138, 91, 0.12)"
+        },
+        "gold": {
+          "value": "#C0892E"
+        },
+        "gold-tint": {
+          "value": "rgba(192, 137, 46, 0.14)"
+        },
+        "terracotta": {
+          "value": "#C75A3F"
+        },
+        "terracotta-tint": {
+          "value": "rgba(199, 90, 63, 0.14)"
+        },
+        "info": {
+          "value": "#5B8DEF"
+        },
+        "info-tint": {
+          "value": "rgba(91, 141, 239, 0.12)"
+        }
+      },
+      "spectrum_ai_accents": {
+        "ai-1": {
+          "value": "#FFB7A8"
+        },
+        "ai-2": {
+          "value": "#FFA9C9"
+        },
+        "ai-3": {
+          "value": "#9B5CFF"
+        },
+        "ai-4": {
+          "value": "#5B8DEF"
+        },
+        "ai-5": {
+          "value": "#3FB8A8"
+        },
+        "ai-g1": {
+          "value": "#C9B6FF"
+        },
+        "ai-g2": {
+          "value": "#AFC8FF"
+        },
+        "ai-tint": {
+          "value": "rgba(155, 92, 255, 0.12)"
+        },
+        "glow-strength": {
+          "value": "0.4"
+        }
+      },
+      "gradients": {
+        "grad-spectrum": {
+          "value": "linear-gradient(100deg, var(--ai-3), var(--ai-4) 46%, var(--ai-5) 86%)"
+        },
+        "grad-ink": {
+          "value": "linear-gradient(160deg, var(--sage-1), var(--sage-0))"
+        }
+      },
+      "typography": {
+        "font-display": {
+          "value": "'Inter Tight', -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif"
+        },
+        "font-body": {
+          "value": "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter Tight', system-ui, sans-serif"
+        },
+        "font-mono": {
+          "value": "'JetBrains Mono', ui-monospace, monospace"
+        },
+        "fs-display": {
+          "value": "84px"
+        },
+        "fs-h1": {
+          "value": "46px"
+        },
+        "fs-h2": {
+          "value": "26px"
+        },
+        "fs-h3": {
+          "value": "22px"
+        },
+        "fs-lead": {
+          "value": "16px"
+        },
+        "fs-body": {
+          "value": "14px"
+        },
+        "fs-sm": {
+          "value": "13px"
+        },
+        "fs-xs": {
+          "value": "12px"
+        },
+        "fs-eyebrow": {
+          "value": "11px"
+        },
+        "fs-mono": {
+          "value": "11px"
+        },
+        "tracking-tight": {
+          "value": "-0.035em"
+        },
+        "tracking-eyebrow": {
+          "value": "0.14em"
+        }
+      },
+      "spacing": {
+        "sp-1": {
+          "value": "4px"
+        },
+        "sp-2": {
+          "value": "8px"
+        },
+        "sp-3": {
+          "value": "12px"
+        },
+        "sp-4": {
+          "value": "16px"
+        },
+        "sp-5": {
+          "value": "20px"
+        },
+        "sp-6": {
+          "value": "24px"
+        },
+        "sp-8": {
+          "value": "32px"
+        },
+        "sp-10": {
+          "value": "40px"
+        },
+        "sp-12": {
+          "value": "48px"
+        },
+        "sp-16": {
+          "value": "64px"
+        }
+      },
+      "radius": {
+        "r-sm": {
+          "value": "6px"
+        },
+        "r-md": {
+          "value": "10px"
+        },
+        "r-lg": {
+          "value": "14px"
+        },
+        "r-xl": {
+          "value": "18px"
+        },
+        "r-pill": {
+          "value": "999px"
+        }
+      },
+      "shadow_elevation": {
+        "sh-1": {
+          "value": "0 1px 3px rgba(20, 20, 30, 0.04)"
+        },
+        "sh-2": {
+          "value": "0 18px 44px -28px rgba(20, 20, 30, 0.28), 0 1px 3px rgba(20, 20, 30, 0.04)"
+        },
+        "sh-3": {
+          "value": "0 24px 60px -24px rgba(20, 20, 30, 0.34), 0 2px 6px rgba(20, 20, 30, 0.06)"
+        },
+        "sh-btn": {
+          "value": "0 10px 22px -12px rgba(20, 20, 30, 0.6)"
+        }
+      },
+      "motion": {
+        "ease-out": {
+          "value": "cubic-bezier(0.22, 0.8, 0.36, 1)"
+        },
+        "dur-fast": {
+          "value": "0.12s"
+        },
+        "dur-med": {
+          "value": "0.4s"
+        }
+      },
+      "layout": {
+        "sidebar-w": {
+          "value": "244px"
+        },
+        "topbar-h": {
+          "value": "64px"
+        }
+      }
+    }
+  },
+  "font_faces": [
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "c3a59da9-2e5d-4023-8734-8127315e041c",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "684fa8fc-8b3c-46ed-a492-f2c40068e195",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "b2c4ce49-dbb6-44b5-b6ee-3cac6b8e1952",
+        "format": "woff2"
+      },
+      "unicode_range": "U+1F00-1FFF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "c3fef0a4-4562-4995-bbc2-e53d267eb754",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "4a5c295f-3a2c-47db-b0a9-19d43eafab9f",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "3af87cd9-eafc-4773-b206-b3a2e53502d7",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "355677ac-a5e6-426c-bd7c-dc1eb28191e7",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "c3a59da9-2e5d-4023-8734-8127315e041c",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "684fa8fc-8b3c-46ed-a492-f2c40068e195",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "b2c4ce49-dbb6-44b5-b6ee-3cac6b8e1952",
+        "format": "woff2"
+      },
+      "unicode_range": "U+1F00-1FFF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "c3fef0a4-4562-4995-bbc2-e53d267eb754",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "4a5c295f-3a2c-47db-b0a9-19d43eafab9f",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "3af87cd9-eafc-4773-b206-b3a2e53502d7",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "italic",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "355677ac-a5e6-426c-bd7c-dc1eb28191e7",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "77e55714-4cb1-4df0-ac46-f92f963ed059",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "eac92dcc-25c8-4ae0-84f8-3f0ddb9542a4",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "089dfeff-3220-46a1-9f61-0f1afcaf3c4b",
+        "format": "woff2"
+      },
+      "unicode_range": "U+1F00-1FFF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "f614b102-f5bb-4147-ae94-52f26ab590f9",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "55dba606-eb5b-4c50-8ec8-62b046d2a2d5",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "f98547a5-b240-41e9-b237-03c56904950b",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "e58b20a0-2ea6-41c1-96d3-2b5c7c7d1a05",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "77e55714-4cb1-4df0-ac46-f92f963ed059",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "eac92dcc-25c8-4ae0-84f8-3f0ddb9542a4",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "089dfeff-3220-46a1-9f61-0f1afcaf3c4b",
+        "format": "woff2"
+      },
+      "unicode_range": "U+1F00-1FFF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "f614b102-f5bb-4147-ae94-52f26ab590f9",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "55dba606-eb5b-4c50-8ec8-62b046d2a2d5",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "f98547a5-b240-41e9-b237-03c56904950b",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "e58b20a0-2ea6-41c1-96d3-2b5c7c7d1a05",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "600",
+      "font_display": "swap",
+      "src": {
+        "uuid": "77e55714-4cb1-4df0-ac46-f92f963ed059",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "600",
+      "font_display": "swap",
+      "src": {
+        "uuid": "eac92dcc-25c8-4ae0-84f8-3f0ddb9542a4",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "600",
+      "font_display": "swap",
+      "src": {
+        "uuid": "089dfeff-3220-46a1-9f61-0f1afcaf3c4b",
+        "format": "woff2"
+      },
+      "unicode_range": "U+1F00-1FFF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "600",
+      "font_display": "swap",
+      "src": {
+        "uuid": "f614b102-f5bb-4147-ae94-52f26ab590f9",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "600",
+      "font_display": "swap",
+      "src": {
+        "uuid": "55dba606-eb5b-4c50-8ec8-62b046d2a2d5",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "600",
+      "font_display": "swap",
+      "src": {
+        "uuid": "f98547a5-b240-41e9-b237-03c56904950b",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "600",
+      "font_display": "swap",
+      "src": {
+        "uuid": "e58b20a0-2ea6-41c1-96d3-2b5c7c7d1a05",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "700",
+      "font_display": "swap",
+      "src": {
+        "uuid": "77e55714-4cb1-4df0-ac46-f92f963ed059",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "700",
+      "font_display": "swap",
+      "src": {
+        "uuid": "eac92dcc-25c8-4ae0-84f8-3f0ddb9542a4",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "700",
+      "font_display": "swap",
+      "src": {
+        "uuid": "089dfeff-3220-46a1-9f61-0f1afcaf3c4b",
+        "format": "woff2"
+      },
+      "unicode_range": "U+1F00-1FFF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "700",
+      "font_display": "swap",
+      "src": {
+        "uuid": "f614b102-f5bb-4147-ae94-52f26ab590f9",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "700",
+      "font_display": "swap",
+      "src": {
+        "uuid": "55dba606-eb5b-4c50-8ec8-62b046d2a2d5",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "700",
+      "font_display": "swap",
+      "src": {
+        "uuid": "f98547a5-b240-41e9-b237-03c56904950b",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "font_family": "Inter Tight",
+      "font_style": "normal",
+      "font_weight": "700",
+      "font_display": "swap",
+      "src": {
+        "uuid": "e58b20a0-2ea6-41c1-96d3-2b5c7c7d1a05",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "font_family": "JetBrains Mono",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "905420e7-5a82-411b-bd9b-4253d1b4406c",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "font_family": "JetBrains Mono",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "cbf18d5d-e9e8-4f82-918f-96c6cea1d1a1",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "font_family": "JetBrains Mono",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "120e5fc1-6309-4431-bf66-f89c64ed2032",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "font_family": "JetBrains Mono",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "f41b44b5-7ba2-4d92-bbbf-b949b6eba3f4",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "font_family": "JetBrains Mono",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "73748c95-c0c6-4afa-9b29-c87618f591ad",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "font_family": "JetBrains Mono",
+      "font_style": "normal",
+      "font_weight": "400",
+      "font_display": "swap",
+      "src": {
+        "uuid": "08887cb8-04d7-496f-91e5-5c49102c8aba",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    },
+    {
+      "font_family": "JetBrains Mono",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "905420e7-5a82-411b-bd9b-4253d1b4406c",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+    },
+    {
+      "font_family": "JetBrains Mono",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "cbf18d5d-e9e8-4f82-918f-96c6cea1d1a1",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+    },
+    {
+      "font_family": "JetBrains Mono",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "120e5fc1-6309-4431-bf66-f89c64ed2032",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+    },
+    {
+      "font_family": "JetBrains Mono",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "f41b44b5-7ba2-4d92-bbbf-b949b6eba3f4",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+    },
+    {
+      "font_family": "JetBrains Mono",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "73748c95-c0c6-4afa-9b29-c87618f591ad",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+    },
+    {
+      "font_family": "JetBrains Mono",
+      "font_style": "normal",
+      "font_weight": "500",
+      "font_display": "swap",
+      "src": {
+        "uuid": "08887cb8-04d7-496f-91e5-5c49102c8aba",
+        "format": "woff2"
+      },
+      "unicode_range": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+    }
+  ],
+  "typography_specimens_from_reference_page": [
+    {
+      "role": "Display",
+      "font": "var(--font-display)",
+      "fontSize": 64,
+      "fontWeight": 600,
+      "letterSpacing": "-0.035em",
+      "lineHeight": 1.1,
+      "sample": "67%"
+    },
+    {
+      "role": "H1",
+      "font": "var(--font-display)",
+      "fontSize": 42,
+      "fontWeight": 600,
+      "letterSpacing": "-0.035em",
+      "lineHeight": 1.1,
+      "sample": "Your team, your way."
+    },
+    {
+      "role": "H2",
+      "font": "var(--font-display)",
+      "fontSize": 26,
+      "fontWeight": 600,
+      "letterSpacing": "-0.025em",
+      "lineHeight": 1.1,
+      "sample": "Background, running quietly"
+    },
+    {
+      "role": "H3",
+      "font": "var(--font-display)",
+      "fontSize": 22,
+      "fontWeight": 600,
+      "letterSpacing": "-0.02em",
+      "lineHeight": 1.1,
+      "sample": "Project overview"
+    },
+    {
+      "role": "Lead",
+      "font": "var(--font-body)",
+      "fontSize": 16,
+      "fontWeight": 400,
+      "letterSpacing": "0",
+      "lineHeight": 1.1,
+      "sample": "Your changes are saved automatically."
+    },
+    {
+      "role": "Body",
+      "font": "var(--font-body)",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "letterSpacing": "0",
+      "lineHeight": 1.1,
+      "sample": "Read, edit where needed, then submit."
+    },
+    {
+      "role": "Small",
+      "font": "var(--font-body)",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "letterSpacing": "0",
+      "lineHeight": 1.1,
+      "sample": "Secondary supporting copy and hints."
+    },
+    {
+      "role": "Eyebrow",
+      "font": "var(--font-body)",
+      "fontSize": 10.5,
+      "fontWeight": 700,
+      "letterSpacing": "0.16em",
+      "textTransform": "uppercase"
+    },
+    {
+      "role": "Mono data",
+      "font": "var(--font-mono)",
+      "fontSize": 12,
+      "letterSpacing": "0.06em"
+    }
+  ],
+  "themes": [
+    {
+      "id": "paper",
+      "name": "Paper",
+      "page": "#F5F5F7",
+      "surface": "#FFFFFF",
+      "surfaceMute": "#EFEFF2",
+      "line": "#E7E7EC",
+      "shadowLine": "#D6D6DC",
+      "success": "#2E7D54",
+      "gold": "#B5803D",
+      "terracotta": "#C75A3F",
+      "info": "#5B8DEF",
+      "dark": false,
+      "ink": [
+        "#1D1D1F",
+        "#2D2D2F",
+        "#6E6E73",
+        "#8A8A8F",
+        "#B0B0B6"
+      ],
+      "accent": [
+        "#9B5CFF",
+        "#5B8DEF",
+        "#3FB8A8"
+      ],
+      "derived_css_variables": {
+        "--cream-0": "#F5F5F7",
+        "--cream-1": "#FFFFFF",
+        "--cream-2": "#E7E7EC",
+        "--cream-shadow": "#D6D6DC",
+        "--surface-mute": "#EFEFF2",
+        "--sage-3": "rgba(155, 92, 255, 0.1)",
+        "--ink-0": "#1D1D1F",
+        "--ink-1": "#2D2D2F",
+        "--ink-2": "#6E6E73",
+        "--ink-3": "#8A8A8F",
+        "--ink-4": "#B0B0B6",
+        "--ai-3": "#9B5CFF",
+        "--ai-4": "#5B8DEF",
+        "--ai-5": "#3FB8A8",
+        "--ai-tint": "rgba(155, 92, 255, 0.12)",
+        "--success": "#2E7D54",
+        "--success-tint": "rgba(46, 125, 84, 0.12)",
+        "--gold": "#B5803D",
+        "--gold-tint": "rgba(181, 128, 61, 0.16)",
+        "--terracotta": "#C75A3F",
+        "--terracotta-tint": "rgba(199, 90, 63, 0.12)",
+        "--info": "#5B8DEF",
+        "--info-tint": "rgba(91, 141, 239, 0.12)",
+        "--grad-spectrum": "linear-gradient(100deg, #9B5CFF, #5B8DEF 46%, #3FB8A8 86%)",
+        "--sage-0": "#1D1D1F"
+      }
+    },
+    {
+      "id": "sand",
+      "name": "Warm Sand",
+      "page": "#F6F1E8",
+      "surface": "#FFFDF7",
+      "surfaceMute": "#F0E9DB",
+      "line": "#E7DECE",
+      "shadowLine": "#D8CDB8",
+      "success": "#3E7D4E",
+      "gold": "#B57E2E",
+      "terracotta": "#BE5436",
+      "info": "#5B8DEF",
+      "dark": false,
+      "ink": [
+        "#241F16",
+        "#3A3327",
+        "#73695A",
+        "#9A907D",
+        "#C2B8A4"
+      ],
+      "accent": [
+        "#C0843A",
+        "#D99441",
+        "#E0B45C"
+      ],
+      "derived_css_variables": {
+        "--cream-0": "#F6F1E8",
+        "--cream-1": "#FFFDF7",
+        "--cream-2": "#E7DECE",
+        "--cream-shadow": "#D8CDB8",
+        "--surface-mute": "#F0E9DB",
+        "--sage-3": "rgba(192, 132, 58, 0.1)",
+        "--ink-0": "#241F16",
+        "--ink-1": "#3A3327",
+        "--ink-2": "#73695A",
+        "--ink-3": "#9A907D",
+        "--ink-4": "#C2B8A4",
+        "--ai-3": "#C0843A",
+        "--ai-4": "#D99441",
+        "--ai-5": "#E0B45C",
+        "--ai-tint": "rgba(192, 132, 58, 0.12)",
+        "--success": "#3E7D4E",
+        "--success-tint": "rgba(62, 125, 78, 0.12)",
+        "--gold": "#B57E2E",
+        "--gold-tint": "rgba(181, 126, 46, 0.16)",
+        "--terracotta": "#BE5436",
+        "--terracotta-tint": "rgba(190, 84, 54, 0.12)",
+        "--info": "#5B8DEF",
+        "--info-tint": "rgba(91, 141, 239, 0.12)",
+        "--grad-spectrum": "linear-gradient(100deg, #C0843A, #D99441 46%, #E0B45C 86%)",
+        "--sage-0": "#1D1D1F"
+      }
+    },
+    {
+      "id": "mist",
+      "name": "Mist",
+      "page": "#EEF2F7",
+      "surface": "#FFFFFF",
+      "surfaceMute": "#E8EDF4",
+      "line": "#E0E6EF",
+      "shadowLine": "#CDD6E2",
+      "success": "#2E7D6B",
+      "gold": "#B5803D",
+      "terracotta": "#C75A3F",
+      "info": "#3F6FD6",
+      "dark": false,
+      "ink": [
+        "#141A24",
+        "#2A3340",
+        "#5C6675",
+        "#8A93A2",
+        "#B4BCC8"
+      ],
+      "accent": [
+        "#3F6FD6",
+        "#4F8FE0",
+        "#4FB6D8"
+      ],
+      "derived_css_variables": {
+        "--cream-0": "#EEF2F7",
+        "--cream-1": "#FFFFFF",
+        "--cream-2": "#E0E6EF",
+        "--cream-shadow": "#CDD6E2",
+        "--surface-mute": "#E8EDF4",
+        "--sage-3": "rgba(63, 111, 214, 0.1)",
+        "--ink-0": "#141A24",
+        "--ink-1": "#2A3340",
+        "--ink-2": "#5C6675",
+        "--ink-3": "#8A93A2",
+        "--ink-4": "#B4BCC8",
+        "--ai-3": "#3F6FD6",
+        "--ai-4": "#4F8FE0",
+        "--ai-5": "#4FB6D8",
+        "--ai-tint": "rgba(63, 111, 214, 0.12)",
+        "--success": "#2E7D6B",
+        "--success-tint": "rgba(46, 125, 107, 0.12)",
+        "--gold": "#B5803D",
+        "--gold-tint": "rgba(181, 128, 61, 0.16)",
+        "--terracotta": "#C75A3F",
+        "--terracotta-tint": "rgba(199, 90, 63, 0.12)",
+        "--info": "#3F6FD6",
+        "--info-tint": "rgba(63, 111, 214, 0.12)",
+        "--grad-spectrum": "linear-gradient(100deg, #3F6FD6, #4F8FE0 46%, #4FB6D8 86%)",
+        "--sage-0": "#1D1D1F"
+      }
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "page": "#EDF2EE",
+      "surface": "#FFFFFF",
+      "surfaceMute": "#E6EDE8",
+      "line": "#DCE6DE",
+      "shadowLine": "#C8D6CC",
+      "success": "#2E7D54",
+      "gold": "#B5803D",
+      "terracotta": "#C75A3F",
+      "info": "#4F8FE0",
+      "dark": false,
+      "ink": [
+        "#16201A",
+        "#2C362E",
+        "#5F6B62",
+        "#8A958C",
+        "#B4BEB6"
+      ],
+      "accent": [
+        "#3FA77B",
+        "#4FB88A",
+        "#5BBFA0"
+      ],
+      "derived_css_variables": {
+        "--cream-0": "#EDF2EE",
+        "--cream-1": "#FFFFFF",
+        "--cream-2": "#DCE6DE",
+        "--cream-shadow": "#C8D6CC",
+        "--surface-mute": "#E6EDE8",
+        "--sage-3": "rgba(63, 167, 123, 0.1)",
+        "--ink-0": "#16201A",
+        "--ink-1": "#2C362E",
+        "--ink-2": "#5F6B62",
+        "--ink-3": "#8A958C",
+        "--ink-4": "#B4BEB6",
+        "--ai-3": "#3FA77B",
+        "--ai-4": "#4FB88A",
+        "--ai-5": "#5BBFA0",
+        "--ai-tint": "rgba(63, 167, 123, 0.12)",
+        "--success": "#2E7D54",
+        "--success-tint": "rgba(46, 125, 84, 0.12)",
+        "--gold": "#B5803D",
+        "--gold-tint": "rgba(181, 128, 61, 0.16)",
+        "--terracotta": "#C75A3F",
+        "--terracotta-tint": "rgba(199, 90, 63, 0.12)",
+        "--info": "#4F8FE0",
+        "--info-tint": "rgba(79, 143, 224, 0.12)",
+        "--grad-spectrum": "linear-gradient(100deg, #3FA77B, #4FB88A 46%, #5BBFA0 86%)",
+        "--sage-0": "#1D1D1F"
+      }
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "page": "#EFEBF7",
+      "surface": "#FFFFFF",
+      "surfaceMute": "#E9E3F3",
+      "line": "#E2DBF0",
+      "shadowLine": "#D2C9E8",
+      "success": "#2E7D54",
+      "gold": "#B5803D",
+      "terracotta": "#C75A3F",
+      "info": "#6E5CFF",
+      "dark": false,
+      "ink": [
+        "#1C1726",
+        "#2E2740",
+        "#655C75",
+        "#8E85A2",
+        "#B8B0C8"
+      ],
+      "accent": [
+        "#7A4FD6",
+        "#9B5CFF",
+        "#B36CE8"
+      ],
+      "derived_css_variables": {
+        "--cream-0": "#EFEBF7",
+        "--cream-1": "#FFFFFF",
+        "--cream-2": "#E2DBF0",
+        "--cream-shadow": "#D2C9E8",
+        "--surface-mute": "#E9E3F3",
+        "--sage-3": "rgba(122, 79, 214, 0.1)",
+        "--ink-0": "#1C1726",
+        "--ink-1": "#2E2740",
+        "--ink-2": "#655C75",
+        "--ink-3": "#8E85A2",
+        "--ink-4": "#B8B0C8",
+        "--ai-3": "#7A4FD6",
+        "--ai-4": "#9B5CFF",
+        "--ai-5": "#B36CE8",
+        "--ai-tint": "rgba(122, 79, 214, 0.12)",
+        "--success": "#2E7D54",
+        "--success-tint": "rgba(46, 125, 84, 0.12)",
+        "--gold": "#B5803D",
+        "--gold-tint": "rgba(181, 128, 61, 0.16)",
+        "--terracotta": "#C75A3F",
+        "--terracotta-tint": "rgba(199, 90, 63, 0.12)",
+        "--info": "#6E5CFF",
+        "--info-tint": "rgba(110, 92, 255, 0.12)",
+        "--grad-spectrum": "linear-gradient(100deg, #7A4FD6, #9B5CFF 46%, #B36CE8 86%)",
+        "--sage-0": "#1D1D1F"
+      }
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "page": "#F8EEF1",
+      "surface": "#FFFFFF",
+      "surfaceMute": "#F3E5EB",
+      "line": "#EEDCE3",
+      "shadowLine": "#E4C9D3",
+      "success": "#2E7D54",
+      "gold": "#B5803D",
+      "terracotta": "#C0392E",
+      "info": "#5B8DEF",
+      "dark": false,
+      "ink": [
+        "#241720",
+        "#3A2730",
+        "#755C68",
+        "#A2858F",
+        "#C8B0BC"
+      ],
+      "accent": [
+        "#E0557F",
+        "#F47FA8",
+        "#FF9EC2"
+      ],
+      "derived_css_variables": {
+        "--cream-0": "#F8EEF1",
+        "--cream-1": "#FFFFFF",
+        "--cream-2": "#EEDCE3",
+        "--cream-shadow": "#E4C9D3",
+        "--surface-mute": "#F3E5EB",
+        "--sage-3": "rgba(224, 85, 127, 0.1)",
+        "--ink-0": "#241720",
+        "--ink-1": "#3A2730",
+        "--ink-2": "#755C68",
+        "--ink-3": "#A2858F",
+        "--ink-4": "#C8B0BC",
+        "--ai-3": "#E0557F",
+        "--ai-4": "#F47FA8",
+        "--ai-5": "#FF9EC2",
+        "--ai-tint": "rgba(224, 85, 127, 0.12)",
+        "--success": "#2E7D54",
+        "--success-tint": "rgba(46, 125, 84, 0.12)",
+        "--gold": "#B5803D",
+        "--gold-tint": "rgba(181, 128, 61, 0.16)",
+        "--terracotta": "#C0392E",
+        "--terracotta-tint": "rgba(192, 57, 46, 0.12)",
+        "--info": "#5B8DEF",
+        "--info-tint": "rgba(91, 141, 239, 0.12)",
+        "--grad-spectrum": "linear-gradient(100deg, #E0557F, #F47FA8 46%, #FF9EC2 86%)",
+        "--sage-0": "#1D1D1F"
+      }
+    },
+    {
+      "id": "porcelain",
+      "name": "Porcelain",
+      "page": "#F1F3F5",
+      "surface": "#FFFFFF",
+      "surfaceMute": "#EAEDF0",
+      "line": "#E5E7EA",
+      "shadowLine": "#D4D7DC",
+      "success": "#2E7D6B",
+      "gold": "#B5803D",
+      "terracotta": "#C75A3F",
+      "info": "#5B7FB0",
+      "dark": false,
+      "ink": [
+        "#181A1D",
+        "#2C3035",
+        "#646A72",
+        "#8C939C",
+        "#B6BCC4"
+      ],
+      "accent": [
+        "#5B7FB0",
+        "#6E93C9",
+        "#5FB0B8"
+      ],
+      "derived_css_variables": {
+        "--cream-0": "#F1F3F5",
+        "--cream-1": "#FFFFFF",
+        "--cream-2": "#E5E7EA",
+        "--cream-shadow": "#D4D7DC",
+        "--surface-mute": "#EAEDF0",
+        "--sage-3": "rgba(91, 127, 176, 0.1)",
+        "--ink-0": "#181A1D",
+        "--ink-1": "#2C3035",
+        "--ink-2": "#646A72",
+        "--ink-3": "#8C939C",
+        "--ink-4": "#B6BCC4",
+        "--ai-3": "#5B7FB0",
+        "--ai-4": "#6E93C9",
+        "--ai-5": "#5FB0B8",
+        "--ai-tint": "rgba(91, 127, 176, 0.12)",
+        "--success": "#2E7D6B",
+        "--success-tint": "rgba(46, 125, 107, 0.12)",
+        "--gold": "#B5803D",
+        "--gold-tint": "rgba(181, 128, 61, 0.16)",
+        "--terracotta": "#C75A3F",
+        "--terracotta-tint": "rgba(199, 90, 63, 0.12)",
+        "--info": "#5B7FB0",
+        "--info-tint": "rgba(91, 127, 176, 0.12)",
+        "--grad-spectrum": "linear-gradient(100deg, #5B7FB0, #6E93C9 46%, #5FB0B8 86%)",
+        "--sage-0": "#1D1D1F"
+      }
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "page": "#0E1117",
+      "surface": "#171C24",
+      "surfaceMute": "#1F2530",
+      "line": "rgba(255,255,255,0.09)",
+      "shadowLine": "rgba(0,0,0,0.5)",
+      "success": "#4FC08C",
+      "gold": "#E0B24B",
+      "terracotta": "#F0795F",
+      "info": "#6E9BFF",
+      "dark": true,
+      "ink": [
+        "#F4F6FA",
+        "#DCE0E8",
+        "#AEB6C4",
+        "#8B93A3",
+        "#697184"
+      ],
+      "accent": [
+        "#9B7CFF",
+        "#6E9BFF",
+        "#4FD0C0"
+      ],
+      "derived_css_variables": {
+        "--cream-0": "#0E1117",
+        "--cream-1": "#171C24",
+        "--cream-2": "rgba(255,255,255,0.09)",
+        "--cream-shadow": "rgba(0,0,0,0.5)",
+        "--surface-mute": "#1F2530",
+        "--sage-3": "rgba(155, 124, 255, 0.18)",
+        "--ink-0": "#F4F6FA",
+        "--ink-1": "#DCE0E8",
+        "--ink-2": "#AEB6C4",
+        "--ink-3": "#8B93A3",
+        "--ink-4": "#697184",
+        "--ai-3": "#9B7CFF",
+        "--ai-4": "#6E9BFF",
+        "--ai-5": "#4FD0C0",
+        "--ai-tint": "rgba(155, 124, 255, 0.2)",
+        "--success": "#4FC08C",
+        "--success-tint": "rgba(79, 192, 140, 0.2)",
+        "--gold": "#E0B24B",
+        "--gold-tint": "rgba(224, 178, 75, 0.22)",
+        "--terracotta": "#F0795F",
+        "--terracotta-tint": "rgba(240, 121, 95, 0.2)",
+        "--info": "#6E9BFF",
+        "--info-tint": "rgba(110, 155, 255, 0.2)",
+        "--grad-spectrum": "linear-gradient(100deg, #9B7CFF, #6E9BFF 46%, #4FD0C0 86%)",
+        "--sage-0": "#9B7CFF"
+      }
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "page": "#141414",
+      "surface": "#1E1E20",
+      "surfaceMute": "#26262A",
+      "line": "rgba(255,255,255,0.08)",
+      "shadowLine": "rgba(0,0,0,0.55)",
+      "success": "#4FB585",
+      "gold": "#E6B84F",
+      "terracotta": "#E8795F",
+      "info": "#6E9BD9",
+      "dark": true,
+      "ink": [
+        "#F6F4F0",
+        "#E0DDD6",
+        "#B2ADA3",
+        "#908B80",
+        "#6C675C"
+      ],
+      "accent": [
+        "#E0A94B",
+        "#D9784A",
+        "#D9B65C"
+      ],
+      "derived_css_variables": {
+        "--cream-0": "#141414",
+        "--cream-1": "#1E1E20",
+        "--cream-2": "rgba(255,255,255,0.08)",
+        "--cream-shadow": "rgba(0,0,0,0.55)",
+        "--surface-mute": "#26262A",
+        "--sage-3": "rgba(224, 169, 75, 0.18)",
+        "--ink-0": "#F6F4F0",
+        "--ink-1": "#E0DDD6",
+        "--ink-2": "#B2ADA3",
+        "--ink-3": "#908B80",
+        "--ink-4": "#6C675C",
+        "--ai-3": "#E0A94B",
+        "--ai-4": "#D9784A",
+        "--ai-5": "#D9B65C",
+        "--ai-tint": "rgba(224, 169, 75, 0.2)",
+        "--success": "#4FB585",
+        "--success-tint": "rgba(79, 181, 133, 0.2)",
+        "--gold": "#E6B84F",
+        "--gold-tint": "rgba(230, 184, 79, 0.22)",
+        "--terracotta": "#E8795F",
+        "--terracotta-tint": "rgba(232, 121, 95, 0.2)",
+        "--info": "#6E9BD9",
+        "--info-tint": "rgba(110, 155, 217, 0.2)",
+        "--grad-spectrum": "linear-gradient(100deg, #E0A94B, #D9784A 46%, #D9B65C 86%)",
+        "--sage-0": "#E0A94B"
+      }
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "page": "#0A0A0E",
+      "surface": "#15151C",
+      "surfaceMute": "#1D1D26",
+      "line": "rgba(255,255,255,0.10)",
+      "shadowLine": "rgba(0,0,0,0.6)",
+      "success": "#45C892",
+      "gold": "#E6B84F",
+      "terracotta": "#FF7E63",
+      "info": "#5B8DEF",
+      "dark": true,
+      "ink": [
+        "#F4F4FA",
+        "#D8D8E4",
+        "#A9A9BA",
+        "#86869A",
+        "#646476"
+      ],
+      "accent": [
+        "#B06CFF",
+        "#5B8DEF",
+        "#3FD0B8"
+      ],
+      "derived_css_variables": {
+        "--cream-0": "#0A0A0E",
+        "--cream-1": "#15151C",
+        "--cream-2": "rgba(255,255,255,0.10)",
+        "--cream-shadow": "rgba(0,0,0,0.6)",
+        "--surface-mute": "#1D1D26",
+        "--sage-3": "rgba(176, 108, 255, 0.18)",
+        "--ink-0": "#F4F4FA",
+        "--ink-1": "#D8D8E4",
+        "--ink-2": "#A9A9BA",
+        "--ink-3": "#86869A",
+        "--ink-4": "#646476",
+        "--ai-3": "#B06CFF",
+        "--ai-4": "#5B8DEF",
+        "--ai-5": "#3FD0B8",
+        "--ai-tint": "rgba(176, 108, 255, 0.2)",
+        "--success": "#45C892",
+        "--success-tint": "rgba(69, 200, 146, 0.2)",
+        "--gold": "#E6B84F",
+        "--gold-tint": "rgba(230, 184, 79, 0.22)",
+        "--terracotta": "#FF7E63",
+        "--terracotta-tint": "rgba(255, 126, 99, 0.2)",
+        "--info": "#5B8DEF",
+        "--info-tint": "rgba(91, 141, 239, 0.2)",
+        "--grad-spectrum": "linear-gradient(100deg, #B06CFF, #5B8DEF 46%, #3FD0B8 86%)",
+        "--sage-0": "#B06CFF"
+      }
+    }
+  ],
+  "keyframes": {
+    "spin": "to { transform: rotate(360deg); }",
+    "shimmer": "from { background-position: 200% 0; } to { background-position: -200% 0; }",
+    "ui-fade-up": "from { transform: translateY(7px); } to { transform: translateY(0); }",
+    "ui-pulse": "0% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(2.8); }",
+    "ui-glow-rotate": "from { transform: rotate(0); } to { transform: rotate(360deg); }"
+  },
+  "global_styles": {
+    "body": {
+      "background": "var(--cream-0)",
+      "color": "var(--ink-1)",
+      "fontFamily": "var(--font-body)",
+      "transition": "background .3s ease",
+      "-webkit-font-smoothing": "antialiased"
+    },
+    "selection": {
+      "background": "var(--ai-tint)"
+    },
+    "focus_visible": {
+      "outline": "2px solid var(--ai-4)",
+      "outlineOffset": "2px"
+    },
+    "scrollbar": {
+      "width": "10px",
+      "height": "10px",
+      "thumbBackground": "var(--cream-shadow)",
+      "thumbBorderRadius": "999px",
+      "thumbBorder": "2px solid transparent",
+      "thumbBackgroundClip": "padding-box"
+    },
+    "utilities": {
+      "ui-fade": {
+        "animation": "ui-fade-up 420ms cubic-bezier(0.2,0,0,1) both",
+        "reducedMotion": "animation: none"
+      },
+      "ui-spectrum": {
+        "background": "var(--grad-spectrum)",
+        "backgroundClip": "text",
+        "-webkitTextFillColor": "transparent",
+        "color": "transparent"
+      },
+      "ui-live": {
+        "base": {
+          "position": "relative",
+          "display": "inline-flex",
+          "width": "8px",
+          "height": "8px",
+          "flex": "none"
+        },
+        "before": {
+          "inset": "0",
+          "borderRadius": "999px",
+          "background": "var(--ai-3)",
+          "boxShadow": "0 0 8px var(--ai-3)"
+        },
+        "after": {
+          "inset": "-2px",
+          "borderRadius": "999px",
+          "border": "1.5px solid var(--ai-3)",
+          "animation": "ui-pulse 2.4s cubic-bezier(0.4,0,0.2,1) infinite"
+        }
+      },
+      "ui-glow": {
+        "position": "fixed",
+        "borderRadius": "50%",
+        "filter": "blur(110px)",
+        "opacity": "var(--glow-strength)",
+        "pointerEvents": "none",
+        "zIndex": "0",
+        "background": "conic-gradient(from 210deg at 50% 50%, var(--ai-1), var(--ai-2), var(--ai-g1), var(--ai-g2), var(--ai-5), var(--ai-1))",
+        "animation": "ui-glow-rotate 30s linear infinite"
+      }
+    }
+  },
+  "icon_set": {
+    "default_viewBox": "0 0 24 24",
+    "default_size": 18,
+    "default_stroke_width": 1.6,
+    "default_stroke_linecap": "round",
+    "default_stroke_linejoin": "round",
+    "documented_grid_icons": [
+      "home",
+      "chat",
+      "team",
+      "doc",
+      "pulse",
+      "rocket",
+      "cog",
+      "help",
+      "lock",
+      "arrow-r",
+      "arrow-l",
+      "plus",
+      "minus",
+      "copy",
+      "pencil",
+      "trash",
+      "mic",
+      "send",
+      "upload",
+      "download",
+      "search",
+      "bell",
+      "phone",
+      "sparkle",
+      "down",
+      "up",
+      "right",
+      "left",
+      "play",
+      "eye",
+      "globe",
+      "logout",
+      "x",
+      "check",
+      "check-circ",
+      "alert",
+      "info",
+      "star",
+      "calendar",
+      "filter",
+      "grid",
+      "list",
+      "dots",
+      "folder",
+      "credit",
+      "link",
+      "activity",
+      "book",
+      "bars",
+      "refresh",
+      "stopwatch",
+      "bolt",
+      "mail",
+      "shield",
+      "shield-check",
+      "shield-off",
+      "dollar",
+      "flask",
+      "flame",
+      "cake",
+      "crown",
+      "heart",
+      "clipboard",
+      "headphones",
+      "circle",
+      "clock",
+      "chair",
+      "grip",
+      "arrival",
+      "phone-in",
+      "phone-out"
+    ],
+    "icons": {
+      "home": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M4 11 12 4l8 7"
+          },
+          {
+            "type": "path",
+            "d": "M6 9.5V20h12V9.5"
+          },
+          {
+            "type": "path",
+            "d": "M10 20v-5h4v5"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M4 11 12 4l8 7\"/><path d=\"M6 9.5V20h12V9.5\"/><path d=\"M10 20v-5h4v5\"/>"
+      },
+      "chat": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12Z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12Z\"/>"
+      },
+      "team": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "circle",
+            "cx": "9",
+            "cy": "8",
+            "r": "3.5"
+          },
+          {
+            "type": "path",
+            "d": "M3 20a6 6 0 0 1 12 0"
+          },
+          {
+            "type": "circle",
+            "cx": "17",
+            "cy": "9",
+            "r": "2.5"
+          },
+          {
+            "type": "path",
+            "d": "M16 20a5 5 0 0 1 5-5"
+          }
+        ],
+        "raw_svg_children": "<circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M3 20a6 6 0 0 1 12 0\"/><circle cx=\"17\" cy=\"9\" r=\"2.5\"/><path d=\"M16 20a5 5 0 0 1 5-5\"/>"
+      },
+      "doc": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M6 3h9l4 4v14H6z"
+          },
+          {
+            "type": "path",
+            "d": "M14 3v5h5"
+          },
+          {
+            "type": "path",
+            "d": "M9 13h6M9 17h4"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M6 3h9l4 4v14H6z\"/><path d=\"M14 3v5h5\"/><path d=\"M9 13h6M9 17h4\"/>"
+      },
+      "pulse": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M3 12h4l2-6 4 12 2-6h6"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M3 12h4l2-6 4 12 2-6h6\"/>"
+      },
+      "rocket": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M4 14 14 4l6 0 0 6L10 20l-3-1-3-3z"
+          },
+          {
+            "type": "circle",
+            "cx": "14.5",
+            "cy": "9.5",
+            "r": "1.5"
+          },
+          {
+            "type": "path",
+            "d": "M5 19l-1 1m6-2-2 2"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M4 14 14 4l6 0 0 6L10 20l-3-1-3-3z\"/><circle cx=\"14.5\" cy=\"9.5\" r=\"1.5\"/><path d=\"M5 19l-1 1m6-2-2 2\"/>"
+      },
+      "cog": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "12",
+            "r": "3"
+          },
+          {
+            "type": "path",
+            "d": "M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h0a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v0a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"
+          }
+        ],
+        "raw_svg_children": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h0a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v0a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z\"/>"
+      },
+      "help": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "12",
+            "r": "9"
+          },
+          {
+            "type": "path",
+            "d": "M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5V14"
+          },
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "17",
+            "r": "0.6",
+            "fill": "currentColor"
+          }
+        ],
+        "raw_svg_children": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5V14\"/><circle cx=\"12\" cy=\"17\" r=\"0.6\" fill=\"currentColor\"/>"
+      },
+      "lock": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "rect",
+            "x": "5",
+            "y": "11",
+            "width": "14",
+            "height": "9",
+            "rx": "2"
+          },
+          {
+            "type": "path",
+            "d": "M8 11V7a4 4 0 0 1 8 0v4"
+          }
+        ],
+        "raw_svg_children": "<rect x=\"5\" y=\"11\" width=\"14\" height=\"9\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/>"
+      },
+      "arrow-r": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M5 12h14M13 5l7 7-7 7"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M5 12h14M13 5l7 7-7 7\"/>"
+      },
+      "arrow-l": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M19 12H5M11 5 4 12l7 7"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M19 12H5M11 5 4 12l7 7\"/>"
+      },
+      "plus": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M12 5v14M5 12h14"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M12 5v14M5 12h14\"/>"
+      },
+      "minus": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M5 12h14"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M5 12h14\"/>"
+      },
+      "copy": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "rect",
+            "x": "8",
+            "y": "8",
+            "width": "12",
+            "height": "12",
+            "rx": "2"
+          },
+          {
+            "type": "path",
+            "d": "M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"
+          }
+        ],
+        "raw_svg_children": "<rect x=\"8\" y=\"8\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2\"/>"
+      },
+      "pencil": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "m4 20 1-5L17 3l4 4L9 19l-5 1Z"
+          },
+          {
+            "type": "path",
+            "d": "m14 6 4 4"
+          }
+        ],
+        "raw_svg_children": "<path d=\"m4 20 1-5L17 3l4 4L9 19l-5 1Z\"/><path d=\"m14 6 4 4\"/>"
+      },
+      "trash": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M4 7h16M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M6 7l1 13h10l1-13"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M4 7h16M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M6 7l1 13h10l1-13\"/>"
+      },
+      "mic": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "rect",
+            "x": "9",
+            "y": "3",
+            "width": "6",
+            "height": "12",
+            "rx": "3"
+          },
+          {
+            "type": "path",
+            "d": "M5 11a7 7 0 0 0 14 0M12 18v3"
+          }
+        ],
+        "raw_svg_children": "<rect x=\"9\" y=\"3\" width=\"6\" height=\"12\" rx=\"3\"/><path d=\"M5 11a7 7 0 0 0 14 0M12 18v3\"/>"
+      },
+      "send": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M3 11 21 3l-8 18-2-8z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M3 11 21 3l-8 18-2-8z\"/>"
+      },
+      "upload": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M12 16V4M6 10l6-6 6 6"
+          },
+          {
+            "type": "path",
+            "d": "M4 20h16"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M12 16V4M6 10l6-6 6 6\"/><path d=\"M4 20h16\"/>"
+      },
+      "download": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M12 4v12M6 10l6 6 6-6"
+          },
+          {
+            "type": "path",
+            "d": "M4 20h16"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M12 4v12M6 10l6 6 6-6\"/><path d=\"M4 20h16\"/>"
+      },
+      "search": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "circle",
+            "cx": "11",
+            "cy": "11",
+            "r": "7"
+          },
+          {
+            "type": "path",
+            "d": "m20 20-4-4"
+          }
+        ],
+        "raw_svg_children": "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-4-4\"/>"
+      },
+      "bell": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M6 15V11a6 6 0 1 1 12 0v4l1 3H5z"
+          },
+          {
+            "type": "path",
+            "d": "M10 21h4"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M6 15V11a6 6 0 1 1 12 0v4l1 3H5z\"/><path d=\"M10 21h4\"/>"
+      },
+      "phone": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M3 5a2 2 0 0 1 2-2h2l2 5-2 1a11 11 0 0 0 6 6l1-2 5 2v2a2 2 0 0 1-2 2A16 16 0 0 1 3 5Z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M3 5a2 2 0 0 1 2-2h2l2 5-2 1a11 11 0 0 0 6 6l1-2 5 2v2a2 2 0 0 1-2 2A16 16 0 0 1 3 5Z\"/>"
+      },
+      "sparkle": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M12 3v3M12 18v3M3 12h3M18 12h3M5.5 5.5l2 2M16.5 16.5l2 2M5.5 18.5l2-2M16.5 7.5l2-2"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M12 3v3M12 18v3M3 12h3M18 12h3M5.5 5.5l2 2M16.5 16.5l2 2M5.5 18.5l2-2M16.5 7.5l2-2\"/>"
+      },
+      "down": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "m6 9 6 6 6-6"
+          }
+        ],
+        "raw_svg_children": "<path d=\"m6 9 6 6 6-6\"/>"
+      },
+      "up": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "m6 15 6-6 6 6"
+          }
+        ],
+        "raw_svg_children": "<path d=\"m6 15 6-6 6 6\"/>"
+      },
+      "right": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "m9 6 6 6-6 6"
+          }
+        ],
+        "raw_svg_children": "<path d=\"m9 6 6 6-6 6\"/>"
+      },
+      "play": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M6 4v16l14-8z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M6 4v16l14-8z\"/>"
+      },
+      "eye": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"
+          },
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "12",
+            "r": "3"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>"
+      },
+      "globe": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "12",
+            "r": "9"
+          },
+          {
+            "type": "path",
+            "d": "M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"
+          }
+        ],
+        "raw_svg_children": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18\"/>"
+      },
+      "logout": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M14 8V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-2"
+          },
+          {
+            "type": "path",
+            "d": "m17 8 4 4-4 4M21 12H9"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M14 8V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-2\"/><path d=\"m17 8 4 4-4 4M21 12H9\"/>"
+      },
+      "x": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M6 6l12 12M18 6 6 18"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M6 6l12 12M18 6 6 18\"/>"
+      },
+      "check": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M5 12l5 5L20 7"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M5 12l5 5L20 7\"/>"
+      },
+      "check-circ": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "12",
+            "r": "9"
+          },
+          {
+            "type": "path",
+            "d": "m8 12 3 3 5-6"
+          }
+        ],
+        "raw_svg_children": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m8 12 3 3 5-6\"/>"
+      },
+      "alert": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M12 9v4M12 17h.01"
+          },
+          {
+            "type": "path",
+            "d": "M10.3 4 3 17a2 2 0 0 0 1.7 3h14.6a2 2 0 0 0 1.7-3L13.7 4a2 2 0 0 0-3.4 0Z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M12 9v4M12 17h.01\"/><path d=\"M10.3 4 3 17a2 2 0 0 0 1.7 3h14.6a2 2 0 0 0 1.7-3L13.7 4a2 2 0 0 0-3.4 0Z\"/>"
+      },
+      "info": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "12",
+            "r": "9"
+          },
+          {
+            "type": "path",
+            "d": "M12 11v5M12 8h.01"
+          }
+        ],
+        "raw_svg_children": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8h.01\"/>"
+      },
+      "star": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "m12 3 2.6 5.6L21 9.5l-4.5 4.3L17.6 21 12 17.8 6.4 21l1.1-7.2L3 9.5l6.4-.9z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"m12 3 2.6 5.6L21 9.5l-4.5 4.3L17.6 21 12 17.8 6.4 21l1.1-7.2L3 9.5l6.4-.9z\"/>"
+      },
+      "calendar": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "rect",
+            "x": "4",
+            "y": "5",
+            "width": "16",
+            "height": "16",
+            "rx": "2"
+          },
+          {
+            "type": "path",
+            "d": "M4 9h16M8 3v4M16 3v4"
+          }
+        ],
+        "raw_svg_children": "<rect x=\"4\" y=\"5\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M4 9h16M8 3v4M16 3v4\"/>"
+      },
+      "filter": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M3 5h18l-7 8v6l-4-2v-4z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M3 5h18l-7 8v6l-4-2v-4z\"/>"
+      },
+      "grid": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "rect",
+            "x": "4",
+            "y": "4",
+            "width": "6",
+            "height": "6",
+            "rx": "1"
+          },
+          {
+            "type": "rect",
+            "x": "14",
+            "y": "4",
+            "width": "6",
+            "height": "6",
+            "rx": "1"
+          },
+          {
+            "type": "rect",
+            "x": "4",
+            "y": "14",
+            "width": "6",
+            "height": "6",
+            "rx": "1"
+          },
+          {
+            "type": "rect",
+            "x": "14",
+            "y": "14",
+            "width": "6",
+            "height": "6",
+            "rx": "1"
+          }
+        ],
+        "raw_svg_children": "<rect x=\"4\" y=\"4\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"14\" y=\"4\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"4\" y=\"14\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"6\" height=\"6\" rx=\"1\"/>"
+      },
+      "list": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01\"/>"
+      },
+      "dots": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "circle",
+            "cx": "5",
+            "cy": "12",
+            "r": "1.4",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "12",
+            "r": "1.4",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "type": "circle",
+            "cx": "19",
+            "cy": "12",
+            "r": "1.4",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "raw_svg_children": "<circle cx=\"5\" cy=\"12\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"19\" cy=\"12\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>"
+      },
+      "folder": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/>"
+      },
+      "credit": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "rect",
+            "x": "3",
+            "y": "5",
+            "width": "18",
+            "height": "14",
+            "rx": "2"
+          },
+          {
+            "type": "path",
+            "d": "M3 10h18M7 15h4"
+          }
+        ],
+        "raw_svg_children": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 10h18M7 15h4\"/>"
+      },
+      "link": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"
+          },
+          {
+            "type": "path",
+            "d": "M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1\"/><path d=\"M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1\"/>"
+      },
+      "activity": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M3 12h4l2-6 4 12 2-6h6"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M3 12h4l2-6 4 12 2-6h6\"/>"
+      },
+      "book": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"
+          },
+          {
+            "type": "path",
+            "d": "M19 18H6a2 2 0 0 0-2 2"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z\"/><path d=\"M19 18H6a2 2 0 0 0-2 2\"/>"
+      },
+      "bars": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M5 20V11M12 20V4M19 20v-6"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M5 20V11M12 20V4M19 20v-6\"/>"
+      },
+      "refresh": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M20 11A8 8 0 1 0 18.5 16.5"
+          },
+          {
+            "type": "path",
+            "d": "M20 5v6h-6"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M20 11A8 8 0 1 0 18.5 16.5\"/><path d=\"M20 5v6h-6\"/>"
+      },
+      "stopwatch": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "13",
+            "r": "8"
+          },
+          {
+            "type": "path",
+            "d": "M12 13V9M9 2h6"
+          }
+        ],
+        "raw_svg_children": "<circle cx=\"12\" cy=\"13\" r=\"8\"/><path d=\"M12 13V9M9 2h6\"/>"
+      },
+      "bolt": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M13 2 4 14h7l-1 8 9-12h-7z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M13 2 4 14h7l-1 8 9-12h-7z\"/>"
+      },
+      "mail": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "rect",
+            "x": "3",
+            "y": "5",
+            "width": "18",
+            "height": "14",
+            "rx": "2"
+          },
+          {
+            "type": "path",
+            "d": "m3 7 9 6 9-6"
+          }
+        ],
+        "raw_svg_children": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"m3 7 9 6 9-6\"/>"
+      },
+      "shield": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z\"/>"
+      },
+      "shield-check": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z"
+          },
+          {
+            "type": "path",
+            "d": "m9 12 2 2 4-4"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z\"/><path d=\"m9 12 2 2 4-4\"/>"
+      },
+      "dollar": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"/>"
+      },
+      "flask": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"
+          },
+          {
+            "type": "path",
+            "d": "M7 15h10"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3\"/><path d=\"M7 15h10\"/>"
+      },
+      "flame": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M12 3c2 3 5 4.5 5 8a5 5 0 0 1-10 0c0-1.5.6-2.6 1.4-3.5C8.8 9 9 10 10 10.5c.7-2 .4-5 2-7.5Z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M12 3c2 3 5 4.5 5 8a5 5 0 0 1-10 0c0-1.5.6-2.6 1.4-3.5C8.8 9 9 10 10 10.5c.7-2 .4-5 2-7.5Z\"/>"
+      },
+      "cake": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M4 21h16v-7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2z"
+          },
+          {
+            "type": "path",
+            "d": "M4 16h16M12 7V3"
+          },
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "4",
+            "r": "0.6",
+            "fill": "currentColor"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M4 21h16v-7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2z\"/><path d=\"M4 16h16M12 7V3\"/><circle cx=\"12\" cy=\"4\" r=\"0.6\" fill=\"currentColor\"/>"
+      },
+      "crown": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M3 8l4 9h10l4-9-5 4-4-6-4 6-5-4z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M3 8l4 9h10l4-9-5 4-4-6-4 6-5-4z\"/>"
+      },
+      "heart": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M12 20s-7-4.3-9.2-8.4A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 9.2 5.6C19 15.7 12 20 12 20Z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M12 20s-7-4.3-9.2-8.4A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 9.2 5.6C19 15.7 12 20 12 20Z\"/>"
+      },
+      "clipboard": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "rect",
+            "x": "8",
+            "y": "3",
+            "width": "8",
+            "height": "4",
+            "rx": "1"
+          },
+          {
+            "type": "path",
+            "d": "M16 5h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2"
+          }
+        ],
+        "raw_svg_children": "<rect x=\"8\" y=\"3\" width=\"8\" height=\"4\" rx=\"1\"/><path d=\"M16 5h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2\"/>"
+      },
+      "left": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "m15 6-6 6 6 6"
+          }
+        ],
+        "raw_svg_children": "<path d=\"m15 6-6 6 6 6\"/>"
+      },
+      "headphones": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M4 14v-2a8 8 0 0 1 16 0v2"
+          },
+          {
+            "type": "rect",
+            "x": "3",
+            "y": "14",
+            "width": "4",
+            "height": "6",
+            "rx": "1.5"
+          },
+          {
+            "type": "rect",
+            "x": "17",
+            "y": "14",
+            "width": "4",
+            "height": "6",
+            "rx": "1.5"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M4 14v-2a8 8 0 0 1 16 0v2\"/><rect x=\"3\" y=\"14\" width=\"4\" height=\"6\" rx=\"1.5\"/><rect x=\"17\" y=\"14\" width=\"4\" height=\"6\" rx=\"1.5\"/>"
+      },
+      "circle": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "12",
+            "r": "9"
+          }
+        ],
+        "raw_svg_children": "<circle cx=\"12\" cy=\"12\" r=\"9\"/>"
+      },
+      "clock": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "12",
+            "r": "9"
+          },
+          {
+            "type": "path",
+            "d": "M12 7v5l3 2"
+          }
+        ],
+        "raw_svg_children": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>"
+      },
+      "phone-in": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M3 5a2 2 0 0 1 2-2h2l2 5-2 1a11 11 0 0 0 6 6l1-2 5 2v2a2 2 0 0 1-2 2A16 16 0 0 1 3 5Z"
+          },
+          {
+            "type": "path",
+            "d": "M15 3v6M21 6l-6 3"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M3 5a2 2 0 0 1 2-2h2l2 5-2 1a11 11 0 0 0 6 6l1-2 5 2v2a2 2 0 0 1-2 2A16 16 0 0 1 3 5Z\"/><path d=\"M15 3v6M21 6l-6 3\"/>"
+      },
+      "phone-out": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M3 5a2 2 0 0 1 2-2h2l2 5-2 1a11 11 0 0 0 6 6l1-2 5 2v2a2 2 0 0 1-2 2A16 16 0 0 1 3 5Z"
+          },
+          {
+            "type": "path",
+            "d": "M16 8l5-5M21 8V3h-5"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M3 5a2 2 0 0 1 2-2h2l2 5-2 1a11 11 0 0 0 6 6l1-2 5 2v2a2 2 0 0 1-2 2A16 16 0 0 1 3 5Z\"/><path d=\"M16 8l5-5M21 8V3h-5\"/>"
+      },
+      "chair": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M6 19v2M18 19v2M5 10V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5M4 10h16a0 0 0 0 1 0 0v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-4a0 0 0 0 1 0 0Z"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M6 19v2M18 19v2M5 10V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5M4 10h16a0 0 0 0 1 0 0v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-4a0 0 0 0 1 0 0Z\"/>"
+      },
+      "grip": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "circle",
+            "cx": "9",
+            "cy": "6",
+            "r": "1.3",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "type": "circle",
+            "cx": "9",
+            "cy": "12",
+            "r": "1.3",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "type": "circle",
+            "cx": "9",
+            "cy": "18",
+            "r": "1.3",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "type": "circle",
+            "cx": "15",
+            "cy": "6",
+            "r": "1.3",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "type": "circle",
+            "cx": "15",
+            "cy": "12",
+            "r": "1.3",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "type": "circle",
+            "cx": "15",
+            "cy": "18",
+            "r": "1.3",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "raw_svg_children": "<circle cx=\"9\" cy=\"6\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"9\" cy=\"12\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"9\" cy=\"18\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15\" cy=\"6\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15\" cy=\"12\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15\" cy=\"18\" r=\"1.3\" fill=\"currentColor\" stroke=\"none\"/>"
+      },
+      "shield-off": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M19.7 14a7 7 0 0 0 .3-2V6l-8-3-3.2 1.2M4.7 4.7 4 5v7c0 4 4 7 8 9a20 20 0 0 0 4.3-3M2 2l20 20"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M19.7 14a7 7 0 0 0 .3-2V6l-8-3-3.2 1.2M4.7 4.7 4 5v7c0 4 4 7 8 9a20 20 0 0 0 4.3-3M2 2l20 20\"/>"
+      },
+      "arrival": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M12 3v12M7 10l5 5 5-5"
+          },
+          {
+            "type": "path",
+            "d": "M5 21h14"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M12 3v12M7 10l5 5 5-5\"/><path d=\"M5 21h14\"/>"
+      },
+      "translate": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M5 8h14M9 4h6M12 4c-1 6-4 12-8 16M11 11c2 2 4 4 6 5M5 20l4-4M14 14l3 5M14 14l-3 5M16 17h2"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M5 8h14M9 4h6M12 4c-1 6-4 12-8 16M11 11c2 2 4 4 6 5M5 20l4-4M14 14l3 5M14 14l-3 5M16 17h2\"/>"
+      },
+      "undo": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M3 7v6h6M21 17a9 9 0 0 0-15-6.7L3 13"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M3 7v6h6M21 17a9 9 0 0 0-15-6.7L3 13\"/>"
+      },
+      "pause": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "rect",
+            "x": "6",
+            "y": "4",
+            "width": "4",
+            "height": "16",
+            "rx": "1"
+          },
+          {
+            "type": "rect",
+            "x": "14",
+            "y": "4",
+            "width": "4",
+            "height": "16",
+            "rx": "1"
+          }
+        ],
+        "raw_svg_children": "<rect x=\"6\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"/><rect x=\"14\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"/>"
+      },
+      "image": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "rect",
+            "x": "3",
+            "y": "3",
+            "width": "18",
+            "height": "18",
+            "rx": "2"
+          },
+          {
+            "type": "circle",
+            "cx": "9",
+            "cy": "9",
+            "r": "2"
+          },
+          {
+            "type": "path",
+            "d": "m21 15-5-5L5 21"
+          }
+        ],
+        "raw_svg_children": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/><path d=\"m21 15-5-5L5 21\"/>"
+      },
+      "attach": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"
+          }
+        ],
+        "raw_svg_children": "<path d=\"m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48\"/>"
+      },
+      "broadcast": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M4.93 19.07a10 10 0 0 1 0-14.14M19.07 4.93a10 10 0 0 1 0 14.14M7.76 16.24a6 6 0 0 1 0-8.49M16.24 7.76a6 6 0 0 1 0 8.49"
+          },
+          {
+            "type": "circle",
+            "cx": "12",
+            "cy": "12",
+            "r": "2"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M4.93 19.07a10 10 0 0 1 0-14.14M19.07 4.93a10 10 0 0 1 0 14.14M7.76 16.24a6 6 0 0 1 0-8.49M16.24 7.76a6 6 0 0 1 0 8.49\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>"
+      },
+      "swap": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+          },
+          {
+            "type": "circle",
+            "cx": "9",
+            "cy": "7",
+            "r": "4"
+          },
+          {
+            "type": "path",
+            "d": "M22 11l-3-3M22 11l-3 3M14 11h8"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 11l-3-3M22 11l-3 3M14 11h8\"/>"
+      },
+      "external": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "strokeWidth_default": 1.6,
+        "strokeLinecap": "round",
+        "strokeLinejoin": "round",
+        "shapes": [
+          {
+            "type": "path",
+            "d": "M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+          },
+          {
+            "type": "path",
+            "d": "M15 3h6v6M10 14 21 3"
+          }
+        ],
+        "raw_svg_children": "<path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"/><path d=\"M15 3h6v6M10 14 21 3\"/>"
+      }
+    }
+  },
+  "production_component_inventory": [
+    {
+      "name": "Icon",
+      "signature": "function Icon({ kind, size = 18, stroke = 1.6, style })",
+      "source_uuid": "0c40d3f6-a1cb-405b-8d8e-8c1d1495e85c"
+    },
+    {
+      "name": "Button",
+      "signature": "function Button({ children, onClick, size = 'md', variant = 'primary', icon, iconLeft, disabled, loading, style })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "IconButton",
+      "signature": "function IconButton({ icon, onClick, active, size = 36, title })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Segmented",
+      "signature": "function Segmented({ options, value, onChange })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Pill",
+      "signature": "function Pill({ children, tone = 'neutral', dot })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "CountBadge",
+      "signature": "function CountBadge({ children, tone = 'ai' })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Tag",
+      "signature": "function Tag({ children, onRemove })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Avatar",
+      "signature": "function Avatar({ name, hue, size = 36, src })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "AvatarGroup",
+      "signature": "function AvatarGroup({ people, size = 32, max = 4 })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Input",
+      "signature": "function Input({ label, placeholder, value, onChange, icon, mono, hint, error, type = 'text' })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Textarea",
+      "signature": "function Textarea({ label, placeholder, value, onChange, rows = 3 })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Select",
+      "signature": "function Select({ label, options, value, onChange })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Checkbox",
+      "signature": "function Checkbox({ label, checked, onChange })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Radio",
+      "signature": "function Radio({ label, checked, onChange })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Toggle",
+      "signature": "function Toggle({ checked, onChange, label })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Slider",
+      "signature": "function Slider({ value, onChange, min = 0, max = 100, suffix = '' })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Stepper",
+      "signature": "function Stepper({ value, onChange, min = 0, max = 99 })",
+      "source_uuid": "c60962bb-e41d-4e7f-81b5-bab3fa917497"
+    },
+    {
+      "name": "Eyebrow",
+      "signature": "function Eyebrow({ children, accent })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Spinner",
+      "signature": "function Spinner({ size = 18, color = 'var(--ai-3)",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Card",
+      "signature": "function Card({ children, style, padding = 24, accent, hover })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "StatCard",
+      "signature": "function StatCard({ label, value, unit, delta, deltaUp, icon })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Tabs",
+      "signature": "function Tabs({ tabs, value, onChange })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Breadcrumb",
+      "signature": "function Breadcrumb({ items })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Pagination",
+      "signature": "function Pagination({ page, total, onChange })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "ProgressBar",
+      "signature": "function ProgressBar({ value, gradient })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Ring",
+      "signature": "function Ring({ value = 67, size = 96, label })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Banner",
+      "signature": "function Banner({ tone = 'info', title, children, onClose })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Toast",
+      "signature": "function Toast({ tone = 'success', title, sub })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Tooltip",
+      "signature": "function Tooltip({ children, label })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "EmptyState",
+      "signature": "function EmptyState({ icon = 'folder', title, sub, action })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Skeleton",
+      "signature": "function Skeleton({ w = '100%', h = 14, r = 6 })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Modal",
+      "signature": "function Modal({ title, children, onClose, footer })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "DropdownMenu",
+      "signature": "function DropdownMenu({ items })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Accordion",
+      "signature": "function Accordion({ items })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "KeyValue",
+      "signature": "function KeyValue({ rows })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "Table",
+      "signature": "function Table({ cols, rows })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    },
+    {
+      "name": "ListItem",
+      "signature": "function ListItem({ icon, hue, title, sub, right })",
+      "source_uuid": "00e84da2-7c83-43a2-af63-23b951aa67af"
+    }
+  ],
+  "non_production_helpers_present_in_bundle": [
+    "Section",
+    "Sub",
+    "Demo",
+    "Grid",
+    "TokenSwatch",
+    "App",
+    "ThemePicker",
+    "TweaksPanel",
+    "TweakSection",
+    "TweakRow",
+    "TweakSlider",
+    "TweakToggle",
+    "TweakRadio",
+    "TweakSelect",
+    "TweakText",
+    "TweakNumber",
+    "TweakColor",
+    "TweakButton"
+  ],
+  "known_gaps": [
+    "AppShell is mentioned in the reference text, but no AppShell function/source is present in this standalone bundle.",
+    "The standalone bundle uses WOFF2 font files; Flutter implementation may need TTF/OTF equivalents or an explicit decision to use system fonts.",
+    "CSS-specific rendering such as backdrop-filter, color-mix, conic-gradient, and web font rasterization may need Flutter approximations."
+  ]
+}

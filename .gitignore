@@ -1,0 +1,21 @@
+# Flutter and Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+doc/api/
+
+# Compiled gallery. The source lives in example/.
+/web/
+
+# Local workspace files
+.DS_Store
+.idea/
+*.iml
+*.log
+.env
+.env.*
+.local/

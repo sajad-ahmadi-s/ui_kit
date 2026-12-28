@@ -1,0 +1,20 @@
+name: ui_kit_example
+description: Visual review app for the ui_kit package.
+publish_to: none
+
+environment:
+  sdk: ">=3.13.0 <4.0.0"
+
+dependencies:
+  material_ui: ^1.13.0
+  ui_kit:
+    path: ..
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
