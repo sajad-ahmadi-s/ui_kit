@@ -221,6 +221,36 @@ void main() {
     }
   });
 
+  for (final (direction, label, font) in [
+    (TextDirection.ltr, 'New exam', 'packages/ui_kit/Inter Tight'),
+    (TextDirection.rtl, 'آزمون جدید', 'packages/ui_kit/Vazirmatn'),
+  ]) {
+    testWidgets('action label aligns with icon in $direction', (tester) async {
+      await tester.pumpWidget(
+        UiTheme(
+          data: _theme,
+          child: Directionality(
+            textDirection: direction,
+            child: Center(
+              child: UiAction.primary(
+                label: label,
+                leadingIcon: UiIconKind.plus,
+                onPressed: () {},
+              ),
+            ),
+          ),
+        ),
+      );
+      final text = tester.widget<Text>(find.text(label));
+      expect(text.style!.fontFamily, font);
+      expect(text.style!.height, 1);
+      expect(
+        tester.getCenter(find.text(label)).dy,
+        closeTo(tester.getCenter(find.byType(UiIcon)).dy, .01),
+      );
+    });
+  }
+
   testWidgets('leading and trailing glyphs render', (tester) async {
     await _pumpUiAction(
       tester,

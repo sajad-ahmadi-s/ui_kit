@@ -63,7 +63,7 @@ final class _UiSelectEntryTrigger extends StatelessWidget {
     final isRtl = Directionality.of(context) == TextDirection.rtl;
     final border = formInputBorder(
       theme: theme,
-      color: hasError ? theme.colors.terracotta : theme.colors.cream2,
+      color: hasError ? theme.colors.terracotta : formDefaultBorderColor(theme),
     );
 
     return SizedBox(

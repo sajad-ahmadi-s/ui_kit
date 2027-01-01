@@ -65,6 +65,7 @@ final class UiTextEntry extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final field = _UiTextEntryField(
+      label: label,
       initialValue: initialValue,
       controller: controller,
       placeholder: placeholder,
@@ -98,6 +99,7 @@ final class UiTextEntry extends StatelessWidget {
 final class _UiTextEntryField extends StatelessWidget {
   const _UiTextEntryField({
     required this.hasError,
+    this.label,
     required this.enabled,
     this.initialValue,
     this.controller,
@@ -118,6 +120,7 @@ final class _UiTextEntryField extends StatelessWidget {
     this.onSubmitted,
   });
 
+  final String? label;
   final String? initialValue;
   final TextEditingController? controller;
   final String? placeholder;
@@ -154,33 +157,36 @@ final class _UiTextEntryField extends StatelessWidget {
 
     return Stack(
       children: <Widget>[
-        TextFormField(
-          controller: controller,
-          initialValue: controller == null ? initialValue : null,
-          enabled: enabled,
-          onChanged: enabled ? onChanged : null,
-          onFieldSubmitted: enabled ? onSubmitted : null,
-          keyboardType: keyboardType,
-          textInputAction: textInputAction,
-          focusNode: focusNode,
-          obscureText: obscureText,
-          autocorrect: autocorrect,
-          enableSuggestions: enableSuggestions,
-          autofillHints: autofillHints,
-          minLines: obscureText ? 1 : minLines,
-          maxLines: obscureText ? 1 : maxLines,
-          cursorColor: theme.colors.ai4,
-          style: formInputTextStyle(
-            context: context,
-            theme: theme,
+        Semantics(
+          label: label,
+          child: TextFormField(
+            controller: controller,
+            initialValue: controller == null ? initialValue : null,
             enabled: enabled,
+            onChanged: enabled ? onChanged : null,
+            onFieldSubmitted: enabled ? onSubmitted : null,
+            keyboardType: keyboardType,
+            textInputAction: textInputAction,
+            focusNode: focusNode,
+            obscureText: obscureText,
+            autocorrect: autocorrect,
+            enableSuggestions: enableSuggestions,
+            autofillHints: autofillHints,
+            minLines: obscureText ? 1 : minLines,
+            maxLines: obscureText ? 1 : maxLines,
+            cursorColor: theme.colors.ai4,
+            style: formInputTextStyle(
+              context: context,
+              theme: theme,
+              enabled: enabled,
+            ),
+            decoration: formInputDecoration(
+              theme: theme,
+              contentPadding: contentPadding,
+              placeholder: placeholder,
+              hasError: hasError,
+            ).copyWith(suffixIcon: suffix),
           ),
-          decoration: formInputDecoration(
-            theme: theme,
-            contentPadding: contentPadding,
-            placeholder: placeholder,
-            hasError: hasError,
-          ).copyWith(suffixIcon: suffix),
         ),
         if (leadingContent != null)
           PositionedDirectional(

@@ -3,6 +3,7 @@ import 'package:flutter/widgets.dart';
 
 import 'package:ui_kit/src/theme/ui_theme.dart';
 import 'package:ui_kit/src/tokens/ui_colors.dart';
+import 'package:ui_kit/src/tokens/ui_typography.dart';
 import 'package:ui_kit/src/theme/ui_theme_data.dart';
 import 'package:ui_kit/src/widgets/effects/ui_pressable.dart';
 import 'package:ui_kit/src/widgets/icons/ui_icon.dart';
@@ -148,7 +149,15 @@ final class UiAction extends StatelessWidget {
                     softWrap: false,
                     style: TextStyle(
                       color: foregroundColor ?? actionVariant.foregroundColor,
+                      fontFamily:
+                          Directionality.of(context) == TextDirection.rtl
+                          ? UiTypography.rtlFontFamily
+                          : UiTypography.interTightFontFamily,
+                      package: UiTypography.fontPackage,
                       fontSize: actionSize.fontSize,
+                      height: 1,
+                      leadingDistribution: TextLeadingDistribution.even,
+                      letterSpacing: 0,
                       fontWeight: FontWeight.w600,
                     ),
                   ),

@@ -8,6 +8,8 @@ import 'package:material_ui/material_ui.dart'
         TextField,
         TextFormField;
 import 'package:flutter/widgets.dart';
+
+
 import 'package:flutter_test/flutter_test.dart';
 
 const _theme = UiThemeData.paper();
@@ -52,6 +54,19 @@ void main() {
     expect(find.text('EMAIL'), findsOneWidget);
     expect(find.text('Email is required'), findsOneWidget);
     expect(enabledBorder?.borderSide.color, _theme.colors.terracotta);
+  });
+
+  testWidgets('text entry exposes its label on the editable field', (
+    tester,
+  ) async {
+    final handle = tester.ensureSemantics();
+    for (final label in ['Email', 'ایمیل']) {
+      await _pumpUiForm(tester, UiTextEntry(label: label));
+      final node = tester.getSemantics(find.byType(TextField));
+      expect(node.label, label);
+      expect(node.flagsCollection.isTextField, isTrue);
+    }
+    handle.dispose();
   });
 
   testWidgets('text entry calls onChanged', (tester) async {

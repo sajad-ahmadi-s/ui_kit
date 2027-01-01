@@ -129,7 +129,7 @@ InputDecoration formInputDecoration({
   final colors = theme.colors;
   final defaultBorder = formInputBorder(
     theme: theme,
-    color: hasError ? colors.terracotta : colors.cream2,
+    color: hasError ? colors.terracotta : formDefaultBorderColor(theme),
   );
   final focusedBorder = formInputBorder(
     theme: theme,
@@ -154,6 +154,11 @@ InputDecoration formInputDecoration({
     focusedBorder: focusedBorder,
   );
 }
+
+Color formDefaultBorderColor(UiThemeData theme) =>
+    theme.colors.cream1.computeLuminance() < 0.1
+    ? theme.colors.ink3
+    : theme.colors.cream2;
 
 OutlineInputBorder formInputBorder({
   required UiThemeData theme,
